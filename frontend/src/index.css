@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+body {
+  margin: 0;
+  background: #0b0b10;
+  color: #f4f4f7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sliders (progress + volume) */
+input[type='range'] { accent-color: #8b5cf6; cursor: pointer; }
+
+/* Thin dark scrollbars */
+* { scrollbar-width: thin; scrollbar-color: #2a2a38 transparent; }
+
+.swiper-slide { width: auto !important; }
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-hover disabled:cursor-not-allowed disabled:opacity-60;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-line px-4 py-2 text-sm font-medium text-white transition hover:border-muted disabled:opacity-60;
+  }
+  .icon-btn {
+    @apply inline-flex h-9 w-9 items-center justify-center rounded-full text-muted transition hover:bg-raised hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand;
+  }
+  .input {
+    @apply w-full rounded-lg border border-line bg-raised px-4 py-3 text-sm text-white placeholder:text-muted focus:border-brand focus:outline-none;
+  }
+}
+
+/* We draw our own clear (x) button in the search box. */
+input[type='search']::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }

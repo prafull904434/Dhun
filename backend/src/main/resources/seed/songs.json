@@ -1,0 +1,22 @@
+[
+  { "id": "1",  "title": "On My Way",           "artist": "Alan Walker",                       "album": "Single" },
+  { "id": "2",  "title": "Faded",               "artist": "Alan Walker",                       "album": "Single" },
+  { "id": "3",  "title": "On & On",             "artist": "Cartoon, Daniel Levi",              "album": "Single" },
+  { "id": "4",  "title": "Mortals",             "artist": "Warriyo",                           "album": "Single" },
+  { "id": "5",  "title": "Ertugrul Ghazi",      "artist": "Ertugrul",                          "album": "Single" },
+  { "id": "6",  "title": "Electronic Music",    "artist": "Electro",                           "album": "Single" },
+  { "id": "7",  "title": "Agar Tum Saath Ho",   "artist": "Arijit Singh",                      "album": "Single" },
+  { "id": "8",  "title": "Suna Hai",            "artist": "Jubin Nautiyal",                    "album": "Single" },
+  { "id": "9",  "title": "Dilbar",              "artist": "Dhvani Bhanushali, Neha Kakkar",    "album": "Single" },
+  { "id": "10", "title": "Duniyaa",             "artist": "Arijit Singh",                      "album": "Single" },
+  { "id": "11", "title": "Lagdi Lahore Di",     "artist": "Arijit Singh",                      "album": "Single" },
+  { "id": "12", "title": "Putt Jatt Da",        "artist": "Diljit Dosanjh",                    "album": "Single" },
+  { "id": "13", "title": "Main Agar",           "artist": "Dhvani Bhanushali",                 "album": "Single" },
+  { "id": "14", "title": "Vaaste",              "artist": "Dhvani Bhanushali",                 "album": "Single" },
+  { "id": "15", "title": "Lut Gaye",            "artist": "Arijit Singh",                      "album": "Single" },
+  { "id": "16", "title": "Meri Zindagi Hai Tu", "artist": "Jubin Nautiyal",                    "album": "Single" },
+  { "id": "17", "title": "Zaroori Tha",         "artist": "Rahat Fateh Ali Khan",              "album": "Single" },
+  { "id": "18", "title": "Pasoori",             "artist": "Ali Sethi, Shae Gill",              "album": "Single" },
+  { "id": "19", "title": "Insane",              "artist": "AP Dhillon",                        "album": "Single" },
+  { "id": "20", "title": "Ae Watan",            "artist": "Arijit Singh",                      "album": "Single" }
+]

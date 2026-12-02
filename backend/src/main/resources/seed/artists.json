@@ -1,0 +1,17 @@
+[
+  { "id": "alan-walker",          "name": "Alan Walker",          "image": "alan.jpg" },
+  { "id": "arijit-singh",         "name": "Arijit Singh",         "image": "arjit.jpg" },
+  { "id": "jubin-nautiyal",       "name": "Jubin Nautiyal",       "image": "jubin.jpg" },
+  { "id": "dhvani-bhanushali",    "name": "Dhvani Bhanushali",    "image": "dhvani.jpg" },
+  { "id": "neha-kakkar",          "name": "Neha Kakkar",          "image": "neha.jpg" },
+  { "id": "diljit-dosanjh",       "name": "Diljit Dosanjh",       "image": "Diljit_Dosanjh.jpg" },
+  { "id": "atif-aslam",           "name": "Atif Aslam",           "image": "atif.jpg" },
+  { "id": "guru-randhawa",        "name": "Guru Randhawa",        "image": "guru.jpg" },
+  { "id": "honey-singh",          "name": "Honey Singh",          "image": "honey.jpg" },
+  { "id": "akhil",                "name": "Akhil",                "image": "akhil.jpg" },
+  { "id": "rahat-fateh-ali-khan", "name": "Rahat Fateh Ali Khan", "image": null },
+  { "id": "ap-dhillon",           "name": "AP Dhillon",           "image": null },
+  { "id": "ali-sethi",            "name": "Ali Sethi",            "image": null },
+  { "id": "warriyo",              "name": "Warriyo",              "image": null },
+  { "id": "daniel-levi",          "name": "Daniel Levi",          "image": null }
+]

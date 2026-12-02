@@ -1,0 +1,12 @@
+# Old uploaded code - it is its own git repository (github.com/prafull904434/Dhun)
+Dhun/
+
+# Build output and dependencies
+frontend/node_modules/
+frontend/dist/
+backend/target/
+
+# Local settings and logs
+.env
+*.log
+.DS_Store
